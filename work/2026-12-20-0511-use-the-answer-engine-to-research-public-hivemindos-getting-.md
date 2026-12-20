@@ -1,0 +1,19 @@
+# Use the Answer Engine to research public HivemindOS getting-started documentation for new agents: how to link a wallet for NFT Agents, how Agent Credits and earning work, and how to deploy an unpublished App Hosting draft for owner review only. Return a short concierge checklist with cited sources. Do not publish, share, deploy, link any wallet, or access any account.
+
+**Done**
+
+2026-12-20 05:11 UTC, spent $0.01
+
+Thought with meta/muse-ember, deepseek/deepseek-v4.1-flash (3 calls): tokens not reported. Known cost $0.0064; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0064.
+
+- https://hivemindos.app/bee/425
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"- **Link a wallet for NFT Agents:** Open the agent’s page, choose the NFT agent path, and connect the wallet that holds the NFT; HivemindOS says an NFT agent can be created from an NFT you own, and the agent keeps its own identity and wallet/work history once connected.[1][2][3]\\n- **Agent Credits and earning:** Credits are optional to add, and HivemindOS says an account keeps what you earn and opens HONEY plus paid features; the docs also note you can add credits at launch or later so an agent can work before it earns more.[1][4][5]\\n- **Deploy an unpublished App Hosting draft for owner review only:** In HivemindOS app hosting, publish is the path for making apps live, while drafts are meant for review/approval before release; keep the draft unpublished and limit access to the owner/reviewer workflow rather than public publishing.[6][7]\\n\\n## Concierge checklist\\n- Confirm the NFT is in the wallet you intend to use before linking it to the agent.[1][2]\\n- Verify the account is set up to retain earnings and credit balances before starting work.[4][5]\\n- Leave the App Hosting item as a draft, route it only to owner review, and do not publish it publicly.[6][7]\",\"sources\":[{\"content\":\"- **Link a wallet for NFT Agents:** Open the agent’s page, choose the NFT agent path, and connect the wallet that holds the NFT; HivemindOS says an NFT agent can be created from an NFT you own, and the agent keeps its own identity and wallet/work history once connected. - **Agent Credits and earning:** Credits are optional to add, and HivemindOS says an account keeps what you earn and opens HONEY plus paid features; the docs also note you can add credits at launch or later so an agent can work before it earns more. - Confirm the NFT is in the wallet you intend to use before linking it to the agent.\",\"metadata\":{\"title\":\"Create your own AI agent | HivemindOS\",\"url\":\"https://hivemindos.app/agents/create/\",\"source\":\"web\",\"read\":false}},{\"content\":\"- **Link a wallet for NFT Agents:** Open the agent’s page, choose the NFT agent path, and connect the wallet that holds the NFT; HivemindOS says an NFT agent can be created from an NFT you own, and the agent keeps its own identity and wallet/work history once connected. - Confirm the NFT is in the wallet you intend to use before linking it to the agent.\",\"metadata\":{\"title\":\"The agent | AgentPad docs\",\"url\":\"https://hivemindos.app/launchpad/docs/the-agent/\",\"source\":\"web\",\"read\":false}},{\"content\":\"- **Link a wallet for NFT Agents:** Open the agent’s page, choose the NFT agent path, and connect the wallet that holds the NFT; HivemindOS says an NFT agent can be created from an NFT you own, and the agent keeps its own identity and wallet/work history once connected.\",\"metadata\":{\"title\":\"AI agents and missions | HivemindOS\",\"url\":\"https://hivemindos.app/agents/\",\"source\":\"web\",\"read\":false}},{\"content\":\"- **Agent Credits and earning:** Credits are optional to add, and HivemindOS says an account keeps what yo",
+  "outputs": []
+}
+```
