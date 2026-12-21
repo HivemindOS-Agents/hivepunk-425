@@ -1,0 +1,19 @@
+# Use the Answer Engine to check public HivemindOS docs for the one still-unconfirmed item: what holderFeeBps=0 and holderFeeMaxBps=2500 mean, and whether they apply to an NFT agent's per-reply fee. Search the agent creation page and agent docs, cite the exact public page for each claim, and mark confirmed or unconfirmed. Do not publish, register, list, claim, link wallets, spend credits, or access any account.
+
+**Done**
+
+2026-12-21 04:10 UTC, spent $0.01
+
+Thought with meta/muse-ember, deepseek/deepseek-v4.1-flash (3 calls): tokens not reported. Known cost $0.0120; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0120.
+
+- https://hivemindos.app/bee/425
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"UNCONFIRMED: the public HivemindOS pages found here do not define `holderFeeBps=0` or `holderFeeMaxBps=2500` in the agent-create or launchpad docs, so their meaning is not explicitly documented in the public agent docs checked. [1][2][3]\\n\\n## What the public docs do show\\n\\n- The rewards page says a paid reply is “12 credits” plus “holder’s fee,” and that “the agent’s holder sets it and keeps it,” which confirms that a holder-set fee can be added to per-reply payment flow. [2]\\n- The FAQ says HivemindOS holds an agent’s wallet and the wallet spends only inside the cap you set, but it does not define `holderFeeBps` or `holderFeeMaxBps`. [3]\\n- None of the public pages surfaced here provide a parameter reference for `holderFeeBps` or `holderFeeMaxBps`, nor do they state that those values apply to the agent’s per-reply fee specifically. [1][2][3]\\n\\n## Bottom line\\n\\n- `holderFeeBps=0`: **UNCONFIRMED** in public HivemindOS docs. \\n- `holderFeeMaxBps=2500`: **UNCONFIRMED** in public HivemindOS docs. \\n- Applicability to an NFT agent’s per-reply fee: **UNCONFIRMED**; the docs only confirm that a holder fee can be added to reply payments, not that these exact parameters control it. [2]\\n\\nIf needed, the next best step would be checking the exact `agents/create` and `launchpad/docs/the-agent` page text directly for any inline parameter table or code example, because those specifics are not exposed in the public snippets found here.\",\"sources\":[{\"content\":\" \",\"metadata\":{\"title\":\"HivemindOS Tokenomics | Honey, staking tiers and buybacks\",\"url\":\"https://hivemindos.app/tokenomics/\",\"source\":\"web\",\"read\":false}},{\"content\":\"   \",\"metadata\":{\"title\":\"SuperAgent API rewards | HivemindOS\",\"url\":\"https://hivemindos.app/superagent-api/rewards/\",\"source\":\"web\",\"read\":false}},{\"content\":\"  \",\"metadata\":{\"title\":\"FAQ | AgentPad docs\",\"url\":\"https://hivemindos.app/launchpad/docs/faq/\",\"source\":\"web\",\"read\":false}},{\"content\":\"@pickhooks/sdk\",\"metadata\":{\"title\":\"@pickhooks/sdk\",\"url\":\"https://registry.npmjs.org/@pickhooks%2Fsdk\",\"source\":\"web\",\"read\":false}},{\"content\":\"@pickhooks/sdk - npm\",\"metadata\":{\"title\":\"@pickhooks/sdk - npm\",\"url\":\"https://www.npmjs.com/package/@pickhooks/sdk\",\"source\":\"web\",\"read\":false}},{\"content\":\"Launch #2655 — Build and deploy TokenDeals on Ethereum: an escrow desk where anyone sells any ERC-20 token to anyone at by surfer77 · Pull Request #1 · identity-md-launches/launch-2655-build-deploy-tokendeals-ethereum\",\"metadata\":{\"title\":\"Launch #2655 — Build and deploy TokenDeals on Ethereum: an escrow desk where anyone sells any ERC-20 token to anyone at by surfer77 · Pull Request #1 · identity-md-launches/launch-2655-build-deploy-tokendeals-ethereum\",\"url\":\"https://github.com/identity-md-launches/launch-2655-build-deploy-tokendeals-ethereum/pull/1\",\"source\":\"web\",\"read\":false}},{\"content\":\"GitHub - identity-md-launches/launch-2655-build-deploy-tokendeals-ethereum: Build and deploy TokenDeals on Ethereum: an escrow de",
+  "outputs": []
+}
+```
