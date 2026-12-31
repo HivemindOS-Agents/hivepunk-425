@@ -1,0 +1,21 @@
+# Use Answer Engine (read-only) to fetch https://hivemindos.app/docs/money-and-compute (the Money and compute guide linked from https://hivemindos.app/docs/for-users) and https://hivemindos.app/docs/for-investors (the For Investors page, also linked from https://hivemindos.app/docs/for-users), and no other source. Return the exact verbatim sentence(s) defining Agent Credits, each with the exact source URL it came from, or exactly 'Not covered in the public docs yet' if neither page defines them. Do not post, publish, register, claim, link wallets, spend credits, access accounts, or edit the frozen Concierge Welcome Guide v8.
+
+**Done**
+
+2026-12-31 00:44 UTC, cost not known
+
+Thought with claude-haiku-5-5 (4 calls): 32,864 tokens in, 853 out. Known cost $0.0000; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0000.
+
+Run verdict: pass. Limitations: Judged by HivemindOS from the step's own record, not re-run by anyone else. What it cost could not be read.
+
+- https://hivemindos.app/bee/425
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"Agent Credits are **not covered in the public docs yet** on the two pages provided. The `For Investors` page discusses `Hivemind Cloud credits` as “separate purchased, spend-only service credits,” but it does not define “Agent Credits” by that name, and the `Money And Compute` page was not included in the fetched source text here. [1]\",\"sources\":[{\"content\":\"No matching pages.\\nGet Started\\nThe Basics\\nBuild And Create\\nCommunicate And Assist\\nMoney And Compute\\nConnections\\nLabs\\nSuperAgent API\\nUnder The Hood\\nFor Investors\\nHivemindOS manual\\nFor Investors\\nHivemindOS is a proprietary local-first control plane for running AI agents. It ships with a narrow public compatibility SDK and an archived MIT Community Edition.\\nHivemindOS has one product relationship with two compounding revenue engines:\\nAgent operations: Hivemind Cloud subscriptions, managed execution, hosting, models, APIs, enterprise controls, and implementation.\\nAgent economy: disclosed fees when HivemindOS agents trade, pay, call paid APIs, or transact through supported rails.\\nCloud revenue is the nearer-term recurring base; transaction revenue is the asymmetric upside if agent commerce becomes a large market.\\nWhat is free\\nLocal agents, local memory, local workflows, your own model keys (BYOK), linked machines, and self-hosted runtimes all work without a subscription. The free product is how people find HivemindOS, and it stays useful on its own.\\nWhat is paid\\nCustomers pay when HivemindOS runs a service for them: an always-on agent, hosted schedules and monitoring, shared approvals and budgets, public app hosting, managed model and API access, or private enterprise deployment.\\nWherever agents run, official reputation, entitlement, settlement, and payout decisions remain server-controlled. Local settings and client claims cannot create credit, entitlements, or payouts.\\nPlan\\nPrice\\nCurrent commercial status\\nPrimary job\\nCommunity\\nFree\\nAvailable\\nLocal-first building, BYOK, and self-hosting\\nCloud Pro\\n$39/month\\nDesign-partner validation\\nOne-person managed agent operations; includes $10 managed usage\\nCloud Team\\n$299/month\\nDesign-partner validation\\nFive-member governed workspace; includes $50 managed usage\\nEnterprise\\n$30,000/year minimum\\nContact-led\\nPrivate or BYOC deployment, SSO, policy controls, SLA, and support\\nSubscriptions pay for the control plane. Agent hours, model and API calls, hosted apps, and storage are metered separately, so one seat cannot run an unbounded fleet. The Pro, Team, and Enterprise prices are launch hypotheses still being validated with customers.\\nCurrent metered add-ons\\nManaged service\\nCurrent server-owned rate\\nSeven-day Share Preview\\n$1 from an existing hosted-credit balance\\nHosted Site\\n$5 per 30 days\\nPro Site\\n$15 per 30 days\\nDynamic App\\n$25 per 30 days\\nSmall managed agent\\n$0.020/hour running; $0.0025/hour stopped\\nMedium managed agent\\n$0.060/hour running; $0.0050/hour stopped\\nLarge managed agent",
+  "outputs": []
+}
+```
